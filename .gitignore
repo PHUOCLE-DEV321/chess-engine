@@ -1,0 +1,9 @@
+*.exe
+*.o
+*.obj
+*.dll
+*.pgn
+*.log
+*.bin
+*.tmp
+*.bak

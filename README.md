@@ -1,5 +1,5 @@
 # Tesla-TSW
-
+Built with assistance from Gemini
 **Tesla-TSW** is a UCI chess engine powered by the **`TSWAVE01 v6`** wave-interference neural evaluation, updated incrementally per move with AVX2 and bitboard Finny Tables.
 
 ## Architecture (`TSWAVE01 v6`)
